@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Recommender</title>
+</head>
+<body>
+    <h2>Movie Recommender System</h2>
+
+    <form action="/movierecommender" method="get">
+        <label>Movie Name:</label><br>
+        <input type="text" name="movie" placeholder="The Dark Knight Rises" required><br><br>
+
+        <label>Number of Recommendations:</label><br>
+        <input type="number" name="k" value="5"><br><br>
+
+        <button type="submit">Recommend</button>
+    </form>
+</body>
+</html>
